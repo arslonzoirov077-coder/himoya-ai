@@ -16,3 +16,24 @@
     }
   ]
 }
+{
+  "name": "HIMOYA AI",
+  "short_name": "HIMOYA AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "description": "Shubhali SMS, Telegram xabari va havolalarni sun'iy intellekt yordamida tekshiring.",
+  "icons": [
+    {
+      "src": "/static/launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
