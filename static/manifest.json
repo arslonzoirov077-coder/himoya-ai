@@ -32,8 +32,44 @@
     },
     {
       "src": "/static/launchericon-512x512.png",
-      "sizes": "512x512",
+      "sizes": "512x512",{
+  "name": "HIMOYA AI — Firibgarlikka qarshi himoya",
+  "short_name": "HIMOYA AI",
+  "description": "Shubhali SMS, Telegram xabari va havolalarni sun'iy intellekt yordamida tekshiring.\nYaratuvchi : ZOYEROV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
       "type": "image/png"
     }
   ]
 }
+{
+  "name": "HIMOYA AI — Firibgarlikka qarshi himoya",
+  "short_name": "HIMOYA AI",
+  "description": "Shubhali SMS, Telegram xabari va havolalarni sun'iy intellekt yordamida tekshiring.\nYaratuvchi : ZOYEROV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
