@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="uz">
-<head>
+<head><link rel="manifest" href="/static/manifest.json">
+<meta name="theme-color" content="#10b981">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HIMOYA AI</title>
@@ -93,6 +95,12 @@ function show(d){
   $('aic').classList.toggle('hidden',!d.ai); if(d.ai)$('aio').textContent=d.ai;
   $('out').scrollIntoView({behavior:'smooth'});
 }
+</script></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/static/sw.js');
+  }
 </script>
+</body>
 </body>
 </html>
